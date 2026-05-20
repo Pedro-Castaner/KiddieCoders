@@ -1,0 +1,35 @@
+﻿<Properties StartupConfiguration="{8025A2AE-728C-3B80-27B1-7DC40233C20A}|">
+  <MonoDevelop.Ide.ItemProperties.Assembly-CSharp PreferredExecutionTarget="f25c58e3-5829-4cb0-a5b6-87f3b47f65ab" />
+  <MultiItemStartupConfigurations />
+  <MonoDevelop.Ide.DebuggingService.PinnedWatches />
+  <MonoDevelop.Ide.Workspace ActiveConfiguration="Debug" />
+  <MonoDevelop.Ide.DebuggingService.Breakpoints>
+    <BreakpointStore />
+  </MonoDevelop.Ide.DebuggingService.Breakpoints>
+  <MonoDevelop.Ide.Workbench ActiveDocument="Assets/Scripts/ButtonSceneLoader.cs">
+    <Files>
+      <File FileName="../../Downloads/Floren AR/Library/PackageCache/com.ptc.vuforia.engine@7cd44775a6dc/Vuforia/Scripts/DefaultObserverEventHandler.cs" />
+      <File FileName="Assets/Scripts/ButtonSceneLoader.cs" Line="40" Column="40" />
+      <File FileName="Assets/Scripts/CanvasManager.cs" Line="1" Column="1" />
+      <File FileName="Assets/Scripts/DragAndDrop.cs" />
+      <File FileName="Assets/Scripts/Fail.cs" />
+      <File FileName="Assets/Scripts/RandomGameController.cs" />
+      <File FileName="Assets/Scripts/ScrollArrowManager.cs" />
+      <File FileName="Assets/Scripts/SessionManager.cs" />
+      <File FileName="Assets/Scripts/TileController.cs" />
+      <File FileName="Assets/Scripts/Games/ActionGameController.cs" />
+      <File FileName="Assets/Scripts/Games/BatGameController.cs" />
+      <File FileName="Assets/Scripts/StarManager.cs" Line="1" Column="1" />
+      <File FileName="Assets/Scripts/Games/DragAndDropBat.cs" />
+      <File FileName="Assets/Scripts/VideoIntroCotroller.cs" Line="45" Column="52" />
+      <File FileName="Assets/Scripts/Games/SnapLeft.cs" />
+      <File FileName="Assets/Scripts/Personaje/CharacterLoader.cs" />
+      <File FileName="Assets/Scripts/Personaje/CharacterSelectManager.cs" />
+      <File FileName="Assets/Scripts/Games/InstructionsAutoClose.cs" />
+      <File FileName="Assets/Scripts/Games/MonkeyGameController.cs" />
+      <File FileName="Assets/Scripts/Games/DragAndDropMonkey.cs" />
+      <File FileName="Assets/Scripts/ARSceneManager.cs" />
+      <File FileName="Assets/Scripts/AR/SelvaARController.cs" />
+    </Files>
+  </MonoDevelop.Ide.Workbench>
+</Properties>

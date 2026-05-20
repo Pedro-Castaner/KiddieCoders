@@ -1,0 +1,5 @@
+/Users/pedrocastener/KiddieCoders/KiddieCoders/.utmp/RelWithDebInfo/251i8523/arm64-v8a/CMakeFiles/edit_cache.dir
+/Users/pedrocastener/KiddieCoders/KiddieCoders/.utmp/RelWithDebInfo/251i8523/arm64-v8a/CMakeFiles/rebuild_cache.dir
+/Users/pedrocastener/KiddieCoders/KiddieCoders/.utmp/RelWithDebInfo/251i8523/arm64-v8a/GameActivity/CMakeFiles/game.dir
+/Users/pedrocastener/KiddieCoders/KiddieCoders/.utmp/RelWithDebInfo/251i8523/arm64-v8a/GameActivity/CMakeFiles/edit_cache.dir
+/Users/pedrocastener/KiddieCoders/KiddieCoders/.utmp/RelWithDebInfo/251i8523/arm64-v8a/GameActivity/CMakeFiles/rebuild_cache.dir
